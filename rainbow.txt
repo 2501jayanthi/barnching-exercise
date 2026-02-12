@@ -3,4 +3,5 @@ orange
 yellow
 green 
 blue 
-pruple
+indigo
+violet
