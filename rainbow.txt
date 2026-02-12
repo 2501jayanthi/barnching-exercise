@@ -1,8 +1,4 @@
 red
-orange
-yellow
-green 
+yellow 
 blue 
-purple
 violet
-pink
